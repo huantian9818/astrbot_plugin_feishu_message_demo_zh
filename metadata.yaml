@@ -1,0 +1,10 @@
+name: astrbot_plugin_feishu_message_demo_zh
+display_name: AstrBot 飞书消息 Demo（中文版）
+desc: 面向新手的飞书/Lark 插件教学示例，覆盖主要消息类型的发送、接收、新版卡片发送与卡片回调。
+short_desc: 飞书消息、卡片与回调教学插件（中文版）。
+version: 1.0.0
+author: moennan
+repo: https://github.com/huantian9818/astrbot_plugin_feishu_message_demo_zh
+support_platforms:
+  - lark
+astrbot_version: ">=4.5.7,<5"
